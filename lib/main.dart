@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'providers/tagihan_provider.dart';
+import 'screens/daftar_tagihan_screen.dart';
 
 void main() {
   runApp(
@@ -20,9 +21,7 @@ class CatatBayarApp extends StatelessWidget {
       title: 'CatatBayar',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(colorSchemeSeed: Colors.teal, useMaterial3: true),
-      home: const Scaffold(
-        body: Center(child: Text('CatatBayar')),
-      ),
+      home: const DaftarTagihanScreen(),
     );
   }
 }
